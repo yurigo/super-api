@@ -21,12 +21,8 @@
   "prettier.tabWidth": 2, // Prettier alinea con 2 espacios (coincide con editor.tabSize)
   // ----------------------------------
   // Configuraciones para Conventional Commits
-  "conventionalCommits.scopes": [
-    "feat",
-    "fix",
-    "docs",
-    "chore",
-    "refactor",
-    "perf"
-  ], // Lista de “scopes” sugeridos al redactar commits convencionales (puedes adaptarla a tus dominios)
+  "conventionalCommits.scopes": ["feat", "fix", "docs", "chore", "refactor", "perf"],
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  } // Lista de “scopes” sugeridos al redactar commits convencionales (puedes adaptarla a tus dominios)
 }
